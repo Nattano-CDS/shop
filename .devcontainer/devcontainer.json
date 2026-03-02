@@ -1,1 +1,1 @@
-{\n    "name": "My Dev Container",\n    "dockerFile": "Dockerfile",\n    "context": ".",\n    "settings": {\n        "terminal.integrated.shell.linux": "/bin/bash"\n    }\n}
+{\n  ".devcontainer": {\n    "name": "WordPress Development",\n    "image": "wordpress:latest",\n    "features": {\n      "docker-in-docker": {}\n    },\n    "settings": {\n      "wordpress.adminUser": "admin",\n      "wordpress.adminPassword": "admin"\n    }\n  }\n}
