@@ -1098,5 +1098,8 @@ export default defineConfig({
       }
     }
   ],
-  base: process.env.GITHUB_PAGES === "true" ? "/price-compare-affiliate-hub/" : "/",
+  base:
+  process.env.GITHUB_PAGES === "true"
+    ? "/shop/"
+    : "/",
 });
