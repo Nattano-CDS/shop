@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "PricePing Product Capture",
+  "description": "Capture Shopee offer IDs and visible prices into PricePing admin.",
+  "version": "0.3.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Capture to PricePing"
+  },
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": [
+    "https://s.shopee.co.th/*",
+    "https://shopee.co.th/*",
+    "https://*.shopee.co.th/*"
+  ]
+}

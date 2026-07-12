@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PricePing Capture</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>PricePing Capture</h1>
+      <p class="hint">Open your Shopee storefront to export a CSV, or open one Shopee product page to capture a single offer.</p>
+
+      <label>
+        PricePing admin URL
+        <input id="adminUrl" value="http://127.0.0.1:5174/admin/products/new" />
+      </label>
+
+      <button id="captureButton" type="button">Export / Capture</button>
+      <p id="status" class="status"></p>
+      <pre id="preview"></pre>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
